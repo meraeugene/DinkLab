@@ -47,7 +47,7 @@ export function useBookingAvailability({
     mutate: mutateSelectedDateAvailability,
   } = useSWR(selectedAvailabilityKey, () => fetchDateAvailability(date, courtIds), {
       revalidateOnFocus: true,
-      refreshInterval: open ? 10000 : 0,
+      refreshInterval: open ? 60000 : 0,
     });
 
   useEffect(() => {
