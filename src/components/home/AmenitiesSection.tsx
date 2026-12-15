@@ -5,13 +5,13 @@ const amenities = [
   {
     title: "2 Pro Courts",
     body: "Black courts, pro lights, pro spacing.",
-    image: "/amenity-court.png",
+    image: "/amenity-court.webp",
     icon: ShieldCheck,
   },
   {
     title: "Roofed Courts",
     body: "Covered play in any weather.",
-    image: "/amenity-roof.png",
+    image: "/amenity-roof.webp",
     icon: PanelsTopLeft,
   },
 ];
@@ -47,6 +47,7 @@ export function AmenitiesSection() {
                   fill
                   sizes="(min-width: 768px) 33vw, 100vw"
                   src={amenity.image}
+                  unoptimized
                 />
                 <div className="absolute inset-x-6 bottom-0 h-px bg-gradient-to-r from-transparent via-white/45 to-transparent" />
               </div>

@@ -82,7 +82,7 @@ export function AuthButton({
     fetchAdminNotifications,
     {
       revalidateOnFocus: true,
-      refreshInterval: auth.open ? 60000 : 0,
+      refreshInterval: auth.open ? 120000 : 0,
     },
   );
 

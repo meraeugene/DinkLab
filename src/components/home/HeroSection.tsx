@@ -28,8 +28,9 @@ export function HeroSection({ businessRules }: HeroSectionProps) {
           fill
           priority
           quality={75}
+          unoptimized
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 120vw, 100vw"
-          src="/dink-lab-court-hero.png"
+          src="/dink-lab-court-hero.webp"
         />
         <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_58%,rgba(255,255,255,0.12),transparent_24%),linear-gradient(90deg,rgba(0,0,0,0.76),rgba(0,0,0,0.34),rgba(0,0,0,0.76)),linear-gradient(180deg,rgba(0,0,0,0.52),rgba(0,0,0,0.18)_42%,#000_100%)]" />
       </div>

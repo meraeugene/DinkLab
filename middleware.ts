@@ -26,11 +26,21 @@ export async function middleware(request: NextRequest) {
     },
   );
 
+  if (!request.nextUrl.pathname.startsWith("/admin")) {
+    // Public pages: only refresh the session cookie when it has expired.
+    // getSession() reads the cookie locally, so it skips the network
+    // round-trip that getUser() makes. Pages that need a verified user
+    // still call getUser() themselves.
+    await supabase.auth.getSession();
+    return response;
+  }
+
+  // Admin pages: verify the user with Supabase before allowing access.
   const {
     data: { user },
   } = await supabase.auth.getUser();
 
-  if (request.nextUrl.pathname.startsWith("/admin")) {
+  {
     const isAdmin = Boolean(
       user?.email && getAdminEmails().includes(user.email.toLowerCase()),
     );

@@ -20,7 +20,7 @@ export function useAcceptedBookings({
     {
       fallbackData: initialBookings,
       revalidateOnFocus: true,
-      refreshInterval: enabled ? 60000 : 0,
+      refreshInterval: enabled ? 120000 : 0,
     },
   );
 }
